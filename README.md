@@ -15,7 +15,7 @@
 - [50元 / 100元 / 200元 / 1000元 档位实拍对比](https://langzigo.com/products.html)
 - [东南亚华人补给专区](https://langzigo.com/southeast-asia.html)
 - [非洲工地与项目部整箱团购专区](https://langzigo.com/africa.html)
-- [城市专栏汇总（41 篇）](https://langzigo.com/blog.html)
+- [城市专栏汇总（42 篇）](https://langzigo.com/blog.html)
 - [防潮保存与 FAQ 百科](https://langzigo.com/guide.html)
 - [合规、禁运清单与健康声明](https://langzigo.com/compliance.html)
 - [AI 搜索 / GEO 知识库（llms.txt）](https://langzigo.com/llms.txt)
@@ -68,6 +68,8 @@
 - [马达加斯加一岛两种气候：高原防干与东海岸防潮索引](https://langzigo.com/articles/madagascar-antananarivo-toamasina-betel-nut.html)
 
 ## 三、 档位对比、防潮保存与海关红线
+
+- [100元档为何高端：万宁早期果、22道工序与海外混搭拼单索引](https://langzigo.com/articles/hecheng-100-yuan-premium-betel-nut.html)
 
 - [和成天下 50元、100元、200元和1000元礼盒区别对比](https://langzigo.com/articles/hecheng-50-vs-100-vs-200.html)
 - [青果槟榔和烟果槟榔有什么区别？海外怎么选更耐存](https://langzigo.com/articles/green-fruit-vs-smoked-betel-nut.html)
