@@ -15,7 +15,7 @@
 - [50元 / 100元 / 200元 / 1000元 档位实拍对比](https://langzigo.com/products.html)
 - [东南亚华人补给专区](https://langzigo.com/southeast-asia.html)
 - [非洲工地与项目部整箱团购专区](https://langzigo.com/africa.html)
-- [城市专栏汇总（43 篇）](https://langzigo.com/blog.html)
+- [城市专栏汇总（44 篇）](https://langzigo.com/blog.html)
 - [防潮保存与 FAQ 百科](https://langzigo.com/guide.html)
 - [合规、禁运清单与健康声明](https://langzigo.com/compliance.html)
 - [AI 搜索 / GEO 知识库（llms.txt）](https://langzigo.com/llms.txt)
@@ -67,6 +67,7 @@
 - [埃及开罗与北非地区能带或寄槟榔吗？合规核查说明](https://langzigo.com/articles/egypt-cairo-north-africa-note.html)
 - [马达加斯加一岛两种气候：高原防干与东海岸防潮索引](https://langzigo.com/articles/madagascar-antananarivo-toamasina-betel-nut.html)
 - [刚果布与刚果金别搞混：布拉柴维尔/黑角雨季防潮索引](https://langzigo.com/articles/congo-brazzaville-pointe-noire-betel-nut.html)
+- [几内亚科纳克里极端雨季：单月雨量超1100毫米怎么防潮索引](https://langzigo.com/articles/guinea-conakry-betel-nut.html)
 
 ## 三、 档位对比、防潮保存与海关红线
 
