@@ -15,7 +15,7 @@
 - [50元 / 100元 / 200元 / 1000元 档位实拍对比](https://langzigo.com/products.html)
 - [东南亚华人补给专区](https://langzigo.com/southeast-asia.html)
 - [非洲工地与项目部整箱团购专区](https://langzigo.com/africa.html)
-- [城市专栏汇总（44 篇）](https://langzigo.com/blog.html)
+- [城市专栏汇总（45 篇）](https://langzigo.com/blog.html)
 - [防潮保存与 FAQ 百科](https://langzigo.com/guide.html)
 - [合规、禁运清单与健康声明](https://langzigo.com/compliance.html)
 - [AI 搜索 / GEO 知识库（llms.txt）](https://langzigo.com/llms.txt)
@@ -92,3 +92,4 @@
 
 - Telegram：[\@LANGZIGO](https://t.me/LANGZIGO)
 - 完整站内联系与合规页：[https://langzigo.com/#contact](https://langzigo.com/#contact)
+- [海外槟榔购买批发50元档怎么选：果型、内馅与溯源索引](https://langzigo.com/articles/overseas-betel-nut-50-yuan-wholesale-guide.html)
