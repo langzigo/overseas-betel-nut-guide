@@ -69,6 +69,7 @@
 - [刚果布与刚果金别搞混：布拉柴维尔/黑角雨季防潮索引](https://langzigo.com/articles/congo-brazzaville-pointe-noire-betel-nut.html)
 - [几内亚科纳克里极端雨季：单月雨量超1100毫米怎么防潮索引](https://langzigo.com/articles/guinea-conakry-betel-nut.html)
 - [马里巴马科双季保存：旱季哈马丹风防干、雨季防潮索引](https://langzigo.com/articles/mali-bamako-betel-nut.html)
+- [卢旺达基加利高原双雨季防潮：内陆转运与整箱拼单索引](https://langzigo.com/articles/rwanda-kigali-betel-nut.html)
 
 ## 三、 档位对比、防潮保存与海关红线
 
