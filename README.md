@@ -71,6 +71,7 @@
 - [马里巴马科双季保存：旱季哈马丹风防干、雨季防潮索引](https://langzigo.com/articles/mali-bamako-betel-nut.html)
 - [卢旺达基加利高原双雨季防潮：内陆转运与整箱拼单索引](https://langzigo.com/articles/rwanda-kigali-betel-nut.html)
 - [贝宁科托努沿海双雨季防潮：全年高湿整箱拼单索引](https://langzigo.com/articles/benin-cotonou-betel-nut.html)
+- [多哥洛美沿海双雨季高湿防潮：雨少湿度高整箱拼单索引](https://langzigo.com/articles/togo-lome-betel-nut.html)
 
 ## 三、 档位对比、防潮保存与海关红线
 
