@@ -72,6 +72,7 @@
 - [卢旺达基加利高原双雨季防潮：内陆转运与整箱拼单索引](https://langzigo.com/articles/rwanda-kigali-betel-nut.html)
 - [贝宁科托努沿海双雨季防潮：全年高湿整箱拼单索引](https://langzigo.com/articles/benin-cotonou-betel-nut.html)
 - [多哥洛美沿海双雨季高湿防潮：雨少湿度高整箱拼单索引](https://langzigo.com/articles/togo-lome-betel-nut.html)
+- [布基纳法索瓦加杜古内陆转运：旱季防干、雨季防潮整箱拼单索引](https://langzigo.com/articles/burkina-faso-ouagadougou-betel-nut.html)
 
 ## 三、 档位对比、防潮保存与海关红线
 
