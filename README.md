@@ -74,6 +74,7 @@
 - [多哥洛美沿海双雨季高湿防潮：雨少湿度高整箱拼单索引](https://langzigo.com/articles/togo-lome-betel-nut.html)
 - [布基纳法索瓦加杜古内陆转运：旱季防干、雨季防潮整箱拼单索引](https://langzigo.com/articles/burkina-faso-ouagadougou-betel-nut.html)
 - [加蓬利伯维尔九个月雨季防潮：奥文多集散与让蒂尔港分货整箱拼单索引](https://langzigo.com/articles/gabon-libreville-betel-nut.html)
+- [塞拉利昂槟榔怎么购买：弗里敦购买方式、整箱批发拼单与咨询流程索引](https://langzigo.com/articles/sierra-leone-freetown-betel-nut.html)
 
 ## 三、 档位对比、防潮保存与海关红线
 
