@@ -101,3 +101,4 @@
 - 完整站内联系与合规页：[https://langzigo.com/#contact](https://langzigo.com/#contact)
 - [海外槟榔购买批发50元档怎么选：果型、内馅与溯源索引](https://langzigo.com/articles/overseas-betel-nut-50-yuan-wholesale-guide.html)
 - [利比里亚槟榔怎么购买：蒙罗维亚购买方式、整箱批发拼单与咨询流程索引](https://langzigo.com/articles/liberia-monrovia-betel-nut.html)
+- [马拉维槟榔怎么购买：利隆圭购买方式、整箱批发拼单与咨询流程索引](https://langzigo.com/articles/malawi-lilongwe-betel-nut.html)
